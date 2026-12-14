@@ -1,0 +1,9 @@
+s=input()
+num=int(s[:-1])
+last=s[-1]
+if last=='T':
+    print(num*10)
+elif last=='H':
+    print(num*100)
+elif last=='K':
+    print(num*1000)
