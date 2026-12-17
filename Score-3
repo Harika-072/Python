@@ -1,0 +1,10 @@
+d=int(input())
+bouns=30
+if d<=20:
+    score=d*2
+elif d<=60:
+    score=(20*2)+(d-20)*4
+else:
+    score=(20*2)+(40*4)+(d-60)*6
+total=score+bouns
+print(total)
