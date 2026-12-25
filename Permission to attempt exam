@@ -1,0 +1,7 @@
+a=input()
+m=input()
+att=int(a[:-1])
+if att>=75 or m=='Y':
+    print("Allowed to write exam")
+else:
+    print("Cannot write exam")
